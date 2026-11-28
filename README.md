@@ -2,6 +2,12 @@
 
 Medical Image Analysis for Pneumonia Detection with comparison for Sequential and Parallel Processing
 
+## Project done by
+-Tanisha Mavle
+-Praniti Patil
+-Sejal Pawale
+-Anjali Sawant
+
 ## Project Overview
 
 Medic-analyze04 is a medical image analysis project focused on pneumonia dataset processing using image preprocessing and computational comparison between sequential and parallel execution models. The project explores how image-based medical analysis can be improved using optimized computational techniques and parallel processing frameworks such as OpenMP.
